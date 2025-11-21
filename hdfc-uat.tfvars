@@ -1,0 +1,7 @@
+rg_name         = "rg-demo-uat"
+demo_vm_name     = "demo-uat-vm01"
+nic_name        = "demo-uat-nic1"
+subscription_id = "ffa2837b-7ffe-444a-bab6-a45fc3eff8fc"
+demo_vm_size     = "Standard_D2s_v3"
+vnet_name       = "demo-uat-vnet-vm01"
+subnet_name     = "demo-uat-sub-vm01"
